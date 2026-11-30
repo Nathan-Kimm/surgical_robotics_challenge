@@ -9,10 +9,10 @@ ghost objects:
 - BODY ghostExit1
 - BODY ghostEntry2
 - BODY ghostExit2
-- BODY ghostEntry3
-- BODY ghostExit3
-- BODY ghostEntry4
-- BODY ghostExit4
+# - BODY ghostEntry3  
+# - BODY ghostExit3  
+# - BODY ghostEntry4  
+# - BODY ghostExit4
 joints: []
 high resolution path: ./high_res/
 low resolution path: ./low_res/

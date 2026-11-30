@@ -9,12 +9,12 @@ bodies:
 - BODY CameraFrame
 - BODY Entry1
 - BODY Entry2
-- BODY Entry3
-- BODY Entry4
+# - BODY Entry3  
+# - BODY Entry4  
 - BODY Exit1
 - BODY Exit2
-- BODY Exit3
-- BODY Exit4
+# - BODY Exit3  
+# - BODY Exit4  
 - BODY Phantom
 - BODY Thread
 - BODY Thread_001
@@ -72,12 +72,12 @@ joints:
 - JOINT Needle-Thread
 - JOINT Phantom-Entry1
 - JOINT Phantom-Entry2
-- JOINT Phantom-Entry3
-- JOINT Phantom-Entry4
+# - JOINT Phantom-Entry3  
+# - JOINT Phantom-Entry4  
 - JOINT Phantom-Exit1
 - JOINT Phantom-Exit2
-- JOINT Phantom-Exit3
-- JOINT Phantom-Exit4
+# - JOINT Phantom-Exit3  
+# - JOINT Phantom-Exit4  
 - JOINT Thread-Thread_001
 - JOINT Thread_001-Thread_002
 - JOINT Thread_002-Thread_003
@@ -269,8 +269,8 @@ BODY CameraFrame:
   location:
     position:
       x: 0.03070
-      y: 0.30887
-      z: 0.87919
+      y: 0.28678
+      z: 0.83824
     orientation:
       r: 0.69813
       p: -0.0
@@ -4640,7 +4640,7 @@ BODY Needle:
   collision mesh type: CONVEX_HULL
   mass: 0.5
   collision margin: 0.0001
-  scale: 1.0
+  scale: 1.15
   location:
     position:
       x: 0.00919
@@ -4738,15 +4738,15 @@ JOINT Phantom-Entry1:
     angular:
       high:
         x: 0.0
-        y: 0.34907
-        z: 0.08727
+        y: 0.0419
+        z: 0.0105
       low:
         x: 0.0
-        y: -0.5236
-        z: -0.08727
+        y: -0.0628
+        z: -0.0105
     linear:
       high:
-        x: 0.01
+        x: 0.0012
         y: 0.0
         z: 0.0
       low:
@@ -4808,15 +4808,15 @@ JOINT Phantom-Entry2:
     angular:
       high:
         x: 0.0
-        y: 0.34907
-        z: 0.08727
+        y: 0.0419
+        z: 0.0105
       low:
         x: 0.0
-        y: -0.5236
-        z: -0.08727
+        y: -0.0628
+        z: -0.0105
     linear:
       high:
-        x: 0.01
+        x: 0.0012
         y: 0.0
         z: 0.0
       low:
@@ -4878,15 +4878,15 @@ JOINT Phantom-Entry3:
     angular:
       high:
         x: 0.0
-        y: 0.34907
-        z: 0.08727
+        y: 0.0
+        z: 0.0
       low:
         x: 0.0
-        y: -0.5236
-        z: -0.08727
+        y: 0.0
+        z: 0.0
     linear:
       high:
-        x: 0.01
+        x: 0.0
         y: 0.0
         z: 0.0
       low:
@@ -4948,15 +4948,15 @@ JOINT Phantom-Entry4:
     angular:
       high:
         x: 0.0
-        y: 0.34907
-        z: 0.08727
+        y: 0.0
+        z: 0.0
       low:
         x: 0.0
-        y: -0.5236
-        z: -0.08727
+        y: 0.0
+        z: 0.0
     linear:
       high:
-        x: 0.01
+        x: 0.0
         y: 0.0
         z: 0.0
       low:
@@ -5018,19 +5018,19 @@ JOINT Phantom-Exit1:
     angular:
       high:
         x: 0.0
-        y: 0.5236
-        z: 0.08727
+        y: 0.0628
+        z: 0.0105
       low:
         x: 0.0
-        y: -0.34907
-        z: -0.08727
+        y: -0.0419
+        z: -0.0105
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.01
+        x: -0.0012
         y: 0.0
         z: 0.0
   enable feedback: false
@@ -5088,19 +5088,19 @@ JOINT Phantom-Exit2:
     angular:
       high:
         x: 0.0
-        y: 0.5236
-        z: 0.08727
+        y: 0.0628
+        z: 0.0105
       low:
         x: 0.0
-        y: -0.34907
-        z: -0.08727
+        y: -0.0419
+        z: -0.0105
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.01
+        x: -0.0012
         y: 0.0
         z: 0.0
   enable feedback: false
@@ -5158,19 +5158,19 @@ JOINT Phantom-Exit3:
     angular:
       high:
         x: 0.0
-        y: 0.5236
-        z: 0.08727
+        y: 0.0
+        z: 0.0
       low:
         x: 0.0
-        y: -0.34907
-        z: -0.08727
+        y: 0.0
+        z: 0.0
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.01
+        x: 0.0
         y: 0.0
         z: 0.0
   enable feedback: false
@@ -5228,19 +5228,19 @@ JOINT Phantom-Exit4:
     angular:
       high:
         x: 0.0
-        y: 0.5236
-        z: 0.08727
+        y: 0.0
+        z: 0.0
       low:
         x: 0.0
-        y: -0.34907
-        z: -0.08727
+        y: 0.0
+        z: 0.0
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.01
+        x: 0.0
         y: 0.0
         z: 0.0
   enable feedback: false
@@ -8710,7 +8710,7 @@ BODY NeedlePickupEntry:
   name: NeedlePickupEntry
   mesh: NeedlePickupEntry.OBJ
   mass: 0.0
-  scale: 1.0
+  scale: 1.15
   location:
     position:
       x: 0.00919
@@ -8838,7 +8838,7 @@ BODY NeedlePickupEntry:
   name: NeedlePickupEntry
   mesh: NeedlePickupEntry.OBJ
   mass: 0.0
-  scale: 1.0
+  scale: 1.15
   location:
     position:
       x: 0.00919
