@@ -4738,15 +4738,15 @@ JOINT Phantom-Entry1:
     angular:
       high:
         x: 0.0
-        y: 0.0419
-        z: 0.0105
+        y: 0.1745
+        z: 0.04363
       low:
         x: 0.0
-        y: -0.0628
-        z: -0.0105
+        y: -0.2618
+        z: -0.04363
     linear:
       high:
-        x: 0.0012
+        x: 0.0
         y: 0.0
         z: 0.0
       low:
@@ -4808,15 +4808,15 @@ JOINT Phantom-Entry2:
     angular:
       high:
         x: 0.0
-        y: 0.0419
-        z: 0.0105
+        y: 0.1745
+        z: 0.04363
       low:
         x: 0.0
-        y: -0.0628
-        z: -0.0105
+        y: -0.2618
+        z: -0.04363
     linear:
       high:
-        x: 0.0012
+        x: 0.0
         y: 0.0
         z: 0.0
       low:
@@ -5018,19 +5018,19 @@ JOINT Phantom-Exit1:
     angular:
       high:
         x: 0.0
-        y: 0.0628
-        z: 0.0105
+        y: 0.2618
+        z: 0.04363
       low:
         x: 0.0
-        y: -0.0419
-        z: -0.0105
+        y: -0.1745
+        z: -0.04363
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.0012
+        x: 0.0
         y: 0.0
         z: 0.0
   enable feedback: false
@@ -5088,19 +5088,19 @@ JOINT Phantom-Exit2:
     angular:
       high:
         x: 0.0
-        y: 0.0628
-        z: 0.0105
+        y: 0.2618
+        z: 0.04363
       low:
         x: 0.0
-        y: -0.0419
-        z: -0.0105
+        y: -0.1745
+        z: -0.04363
     linear:
       high:
         x: 0.0
         y: 0.0
         z: 0.0
       low:
-        x: -0.0012
+        x: 0.0
         y: 0.0
         z: 0.0
   enable feedback: false
